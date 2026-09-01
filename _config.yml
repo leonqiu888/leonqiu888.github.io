@@ -3,17 +3,17 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: Hexo
+title: (ฅ´ω`ฅ)Leon的技术栈
 subtitle: ''
 description: ''
 keywords:
-author: John Doe
-language: en
-timezone: ''
+author: Leon Qiu
+language: ch
+timezone: 'ShangHai'
 
 # URL
-## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: http://example.com
+## Set your site url here. For example, if you use GitHub Page, set url as 'https://leonqiu888.github.io/project'
+url: https://leonqiu888.github.io/project
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
