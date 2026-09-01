@@ -13,7 +13,7 @@ timezone: 'ShangHai'
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://leonqiu888.github.io/project'
-url: https://leonqiu888.github.io/project
+url: https://blog.404504.xyz/
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
