@@ -3,13 +3,25 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: (喔吢聪塦喔?Leon鐨勬妧鏈爤
+title: LeonQiu
 subtitle: ''
 description: ''
 keywords:
 author: Leon Qiu
-language: ch
+language: zh-CN
 timezone: 'Asia/Shanghai'
+
+search:
+  path: search.xml
+  field: post
+  content: true
+  format: html
+
+
+marked:
+  prependRoot: true
+  postAsset: true
+
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://leonqiu888.github.io/project'
@@ -40,7 +52,7 @@ external_link:
   exclude: ''
 filename_case: 0
 render_drafts: false
-post_asset_folder: false
+post_asset_folder: true
 relative_link: false
 future: true
 syntax_highlighter: highlight.js
